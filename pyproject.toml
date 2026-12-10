@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,6 +8,8 @@ version = "0.1.0"
 description = "Cost-aware hedging of a short option with SPY shares when the exit date is known"
 readme = "README.md"
 requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
 # Exact pins match requirements.txt so results reproduce; keep the two in sync.
 dependencies = [
     "numpy==2.3.5",

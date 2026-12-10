@@ -24,7 +24,7 @@ COLUMNS = [
 
 def read_sample(path, download=False):
     path = fetch_verified(path, URL, SHA256, download,
-                          headers={"User-Agent": "spx-hedging-lab research sample reader"})
+                          headers={"User-Agent": "exit-aware-hedging research sample reader"})
     with ZipFile(path) as z, z.open(MEMBER) as csv:
         return pd.read_csv(csv, usecols=COLUMNS)
 

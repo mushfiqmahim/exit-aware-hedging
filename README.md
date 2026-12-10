@@ -1,6 +1,6 @@
 # Hedging an option position when you know the exit date
 
-[![tests](https://github.com/mushfiqmahim/spx-hedging-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/mushfiqmahim/spx-hedging-lab/actions/workflows/tests.yml)
+[![tests](https://github.com/mushfiqmahim/exit-aware-hedging/actions/workflows/tests.yml/badge.svg)](https://github.com/mushfiqmahim/exit-aware-hedging/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A desk is short an option, hedges it with SPY shares, pays a fee on every share traded and must unwind on a known date. This project solves the daily share decision exactly under a two-point forecast of target moves (an integer dynamic program with a closed-form final-night rule) and backtests it on 304 short SPY put positions across nine years, 2010–2023.
 
@@ -64,3 +64,7 @@ python -m hedgelab.multiyear --download   # full nine-year rerun, about 0.5 GB
 ```
 
 Raw data (`data/`) and ledgers (`work/`) are git-ignored.
+
+## License
+
+Code: [MIT](LICENSE). Market data and data-derived outputs remain under each provider's terms; see [Data sources](docs/DATA_SOURCES.md).

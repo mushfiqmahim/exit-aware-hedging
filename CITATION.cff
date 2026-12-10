@@ -6,4 +6,5 @@ authors:
     given-names: Mushfiq
 version: 0.1.0
 date-released: 2026-12-10
-repository-code: "https://github.com/mushfiqmahim/spx-hedging-lab"
+repository-code: "https://github.com/mushfiqmahim/exit-aware-hedging"
+license: MIT
