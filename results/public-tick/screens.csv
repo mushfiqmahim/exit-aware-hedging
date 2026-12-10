@@ -1,0 +1,5 @@
+shares_per_reported_stock_unit,timestamp_diagnostic,valid,capacity,known,fresh,synchronous,capacity_option_mean_cost_usd,capacity_stock_mean_cost_usd,capacity_combined_mean_cost_usd,capacity_combined_median_cost_usd,synchronous_option_mean_cost_usd,synchronous_stock_mean_cost_usd,synchronous_combined_mean_cost_usd,synchronous_combined_median_cost_usd
+1,message,286,0,0,0,0,,,,,,,,
+1,visible,286,0,0,0,0,,,,,,,,
+100,message,286,185,185,158,57,36.891892,2.513514,39.405405,37.500000,33.157895,2.500000,35.657895,37.500000
+100,visible,286,185,26,17,2,36.891892,2.513514,39.405405,37.500000,27.500000,2.500000,30.000000,30.000000

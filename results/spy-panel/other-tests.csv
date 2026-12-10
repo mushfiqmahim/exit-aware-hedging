@@ -1,0 +1,2 @@
+candidate,reference,years,lower_years,mean_difference,t_statistic,t_p_value,sign_test_p_value,signed_rank_p_value,candidate_mean_score,reference_mean_score
+one-step,daily-delta,9,7,-0.050924,-1.3061,0.227821,0.179688,0.203125,0.51969,0.570614

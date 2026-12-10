@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Hedging an option position when you know the exit date"
+authors:
+  - family-names: Mahim
+    given-names: Mushfiq
+version: 0.1.0
+date-released: 2026-12-10
+repository-code: "https://github.com/mushfiqmahim/spx-hedging-lab"

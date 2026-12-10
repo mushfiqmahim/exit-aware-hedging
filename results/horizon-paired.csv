@@ -1,0 +1,10 @@
+metric,difference,lower95,upper95,candidate,reference
+daily_error_usd,-2.45434422532,-6.67510173183,0.942101775098,final-night,one-step
+spy_cost_per_day_usd,-0.101386257143,-0.141175545357,-0.0592515146429,final-night,one-step
+risk_cost_per_day_usd,-0.272460316782,-0.520551355433,-0.0491855597575,final-night,one-step
+daily_error_usd,-2.45434422532,-6.67510173183,0.942101775098,five-night,one-step
+spy_cost_per_day_usd,-0.101386257143,-0.141175545357,-0.0592515146429,five-night,one-step
+risk_cost_per_day_usd,-0.272460316782,-0.520551355433,-0.0491855597575,five-night,one-step
+daily_error_usd,0,0,0,five-night,final-night
+spy_cost_per_day_usd,0,0,0,five-night,final-night
+risk_cost_per_day_usd,0,0,0,five-night,final-night

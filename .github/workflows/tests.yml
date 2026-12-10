@@ -1,0 +1,25 @@
+name: Hedge accounting tests
+on: [push, pull_request]
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install package with research extra (same pins as requirements.txt)
+        run: python -m pip install -e ".[research]" pyflakes==3.4.0
+      - name: Import every module
+        run: python -c "import importlib, pkgutil, hedgelab; [importlib.import_module('hedgelab.' + m.name) for m in pkgutil.iter_modules(hedgelab.__path__)]"
+      - name: Lint (unused imports, undefined names)
+        run: python -m pyflakes hedgelab tests tools
+      - name: Unit tests (offline)
+        run: python -m unittest discover -s tests -v

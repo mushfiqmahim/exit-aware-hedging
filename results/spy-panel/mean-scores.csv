@@ -1,0 +1,10 @@
+policy,mean_score
+daily-delta,0.570614
+daily-full,0.603954
+final-night,0.517283
+five-night,0.470077
+full-entry-then-one-step,0.557858
+matched-entry-then-one-step,0.481978
+one-step,0.51969
+whalley-wilmott,0.488157
+unhedged,1.08018

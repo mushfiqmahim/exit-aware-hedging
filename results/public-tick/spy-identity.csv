@@ -1,0 +1,2 @@
+date,strike,stock_minutes,matched_minutes,median_abs_gap_usd,p95_abs_gap_usd,max_abs_gap_usd
+2025-08-19,640.000000,390,389,0.015000,0.050000,0.150000

@@ -1,0 +1,3 @@
+candidate,reference,planned_episodes,common_episodes,common_intervals,net_difference,candidate_daily_error,candidate_spy_crossing_per_interval,candidate_risk_cost_per_interval,reference_daily_error,reference_spy_crossing_per_interval,reference_risk_cost_per_interval,risk_cost_difference
+five-night,daily-delta,14,0,0,,,,,,,,
+five-night,one-step,14,0,0,,,,,,,,

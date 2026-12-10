@@ -1,0 +1,5 @@
+year,one_step_shares_traded,five_night_minus_one_step,unhedged_score,best_hedge_score,unhedged_at_least_as_good
+2012,24,0.000128774,0.228218,0.229113,True
+2013,0,0.00419776,0.212617,0.212617,True
+2014,0,0.00491459,0.325445,0.325445,True
+2016,138,0.0588723,0.374598,0.380031,True

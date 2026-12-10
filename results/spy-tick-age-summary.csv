@@ -1,0 +1,2 @@
+first_date,last_date,dates,sides,min_ms_before_close,median_ms_before_close,max_ms_before_close,sides_regular_condition,dates_bid_ask_venues_differ
+2013-10-07,2013-10-11,5,10,1,5.0,24,10,3

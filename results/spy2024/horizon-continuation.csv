@@ -1,0 +1,5 @@
+nights_left,decisions,same_action,shock_certificate,flat,strict_optimum,largest_neighbor_change_usd,smallest_neighbor_margin_usd,largest_roundoff_tolerance_usd
+5,33,0,0,0,0,0.060746,-0.0594263618621,7.24068058844e-13
+4,33,27,0,0,27,0.058575,-0.0501314313166,5.43820078747e-13
+3,33,29,0,0,29,0.0548582474672,-0.0400362824914,3.63638719136e-13
+2,33,31,0,0,31,0.055909,-0.0363038340327,2.22356959512e-13

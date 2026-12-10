@@ -1,0 +1,21 @@
+date,source,reference_clock,policy,episode,decision,contract,step,shares_before,trade,shares_after,capacity
+2013-10-04,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,daily-delta,2013-10-04,2013-10-03,SPY131116P00168000,0,0,-51,-51,size covers order
+2013-10-04,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,five-night,2013-10-04,2013-10-03,SPY131116P00168000,0,0,0,0,hold
+2013-10-07,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,daily-delta,2013-10-04,2013-10-04,SPY131116P00168000,1,-51,6,-45,size covers order
+2013-10-07,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,five-night,2013-10-04,2013-10-04,SPY131116P00168000,1,0,0,0,hold
+2013-10-08,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,daily-delta,2013-10-04,2013-10-07,SPY131116P00168000,2,-45,-6,-51,size covers order
+2013-10-08,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,five-night,2013-10-04,2013-10-07,SPY131116P00168000,2,0,0,0,hold
+2013-10-09,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,daily-delta,2013-10-04,2013-10-08,SPY131116P00168000,3,-51,-9,-60,size covers order
+2013-10-09,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,five-night,2013-10-04,2013-10-08,SPY131116P00168000,3,0,0,0,hold
+2013-10-10,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,daily-delta,2013-10-04,2013-10-09,SPY131116P00168000,4,-60,0,-60,hold
+2013-10-10,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,five-night,2013-10-04,2013-10-09,SPY131116P00168000,4,0,0,0,hold
+2013-10-11,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,daily-delta,2013-10-04,2013-10-10,SPY131116P00168000,5,-60,60,0,size covers order
+2013-10-11,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,five-night,2013-10-04,2013-10-10,SPY131116P00168000,5,0,0,0,hold
+2023-08-03,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,daily-delta,2023-07-27,2023-08-02,SPY230915P00456000,5,-43,43,0,size covers order
+2023-08-03,LEAN consolidated SPY minute quote,15:59-16:00 minute bar,five-night,2023-07-27,2023-08-02,SPY230915P00456000,5,-12,12,0,size covers order
+2023-08-25,Cboe DataShop underlying 15:45,15:45 scheduled snapshot,daily-delta,2023-08-22,2023-08-24,SPY231020P00439000,3,-38,-9,-47,unknown
+2023-08-25,Cboe DataShop underlying 15:45,15:45 scheduled snapshot,five-night,2023-08-22,2023-08-24,SPY231020P00439000,3,-24,0,-24,hold
+2023-10-02,NYSE National venue BBO,last venue quote before 16:00,daily-delta,2023-09-26,2023-09-29,SPY231117P00432000,4,-49,-2,-51,size covers order
+2023-10-02,NYSE National venue BBO,last venue quote before 16:00,five-night,2023-09-26,2023-09-29,SPY231117P00432000,4,-42,0,-42,hold
+2023-10-03,NYSE National venue BBO,last venue quote before 16:00,daily-delta,2023-09-26,2023-10-02,SPY231117P00432000,5,-51,51,0,size covers order
+2023-10-03,NYSE National venue BBO,last venue quote before 16:00,five-night,2023-09-26,2023-10-02,SPY231117P00432000,5,-42,42,0,size covers order

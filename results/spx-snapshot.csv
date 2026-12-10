@@ -1,0 +1,4 @@
+session,snapshot_et,group,source_spy_rows,unique_spy_snapshots,spx_puts_before_price_and_size_screen,contracts,expirations,spy_one_way_half_spread_bps,median_spy_shares,median_spx_one_way_usd,median_spx_one_way_premium_bps,median_spy_one_way_usd,median_joint_one_way_usd,median_spy_one_bp_proxy_usd
+2023-08-25,15:45,all_30_60d,7630,1,326,297,1,0.23,160.0,20.0,96.06,1.6,21.6,7.05
+2023-08-25,15:45,within_3pct,7630,1,326,53,1,0.23,444.0,40.0,56.68,4.44,44.69,19.57
+2023-08-25,15:45,selection_rule,7630,1,326,1,1,0.23,444.0,40.0,48.66,4.44,44.44,19.57

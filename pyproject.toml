@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hedgelab"
+version = "0.1.0"
+description = "Cost-aware hedging of a short option with SPY shares when the exit date is known"
+readme = "README.md"
+requires-python = ">=3.12"
+# Exact pins match requirements.txt so results reproduce; keep the two in sync.
+dependencies = [
+    "numpy==2.3.5",
+    "pandas==2.2.3",
+    "matplotlib==3.10.8",
+]
+
+[project.optional-dependencies]
+# Parquet readers and the XNYS calendar, needed by multiyear, etf_replication
+# and the quote and tick studies. The unit tests do not need them.
+research = [
+    "pyarrow==19.0.1",
+    "exchange-calendars==4.11.3",
+]
+
+[tool.setuptools]
+packages = ["hedgelab"]
+
+[tool.setuptools.package-data]
+hedgelab = ["*.json"]
